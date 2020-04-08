@@ -1,1 +1,1 @@
-Welcome to the Index wiki!
+欢迎使用HeteroCraft WIKI
