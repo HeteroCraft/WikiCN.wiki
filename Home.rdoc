@@ -1,4 +1,4 @@
-=head3 HeteroCraft
+[Top](https://github.com/HeteroCraft/WikiCN/wiki#top)
 
 欢迎使用HeteroCraft WIKI~
 <br>
